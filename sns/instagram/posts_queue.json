@@ -1,0 +1,85 @@
+{
+  "account": "@passhari_game",
+  "timezone": "Asia/Tokyo",
+  "posts": [
+    {
+      "id": "post-001",
+      "title": "初回投稿：写真をたよりに探しだせ！（ゲーム紹介カルーセル）",
+      "scheduled_at": "2026-12-28T20:00:00+09:00",
+      "status": "published",
+      "images": [
+        "assets/sns/post1_5a_sagashidase.jpg",
+        "assets/sns/post1_5b_dokode.jpg",
+        "assets/sns/post1_5c_mane.jpg",
+        "assets/sns/post1_4c_saiten.jpg"
+      ],
+      "caption": "写真をたよりに、同じ場所・同じポーズを探しだせ！📷✨\n\n3階建てのショッピングモール「ひかりの森モール」を舞台にした、3D写真さがしゲーム『PASSHARI』を開発中です。\n\n1️⃣ 逃走者が撮った写真から場所を推理\n2️⃣ モールを駆け回って同じ場所を発見\n3️⃣ 同じ画角・同じポーズでパシャリ！\n4️⃣ 5つの項目で一致度を自動採点🎯\n\nこれからモールの写真や「ここどこ？」クイズ、住んでいる変な生き物たちも紹介していきます。\nぜひフォローして見守ってください！\n\n🇬🇧 Developing \"PASSHARI\", a 3D photo-hunt & pose-matching game set in a cozy shopping mall! Find the exact spot, match the pose, and get scored.\n\n#PASSHARI #インディーゲーム #個人ゲーム開発 #indiegame #gamedev #3Dゲーム #写真ゲーム #ひかりの森モール",
+      "published_media_id": "18062964560600703",
+      "published_at": "2026-12-28T23:53:43+09:00"
+    },
+    {
+      "id": "post-004",
+      "title": "【優先1・探し絵】この中に1人だけ隠れています！5秒で見つけられる？",
+      "scheduled_at": "2026-12-30T20:00:00+09:00",
+      "status": "pending",
+      "images": [
+        "sns/instagram/generated/3d_shots/shot_04a_find_me.jpg",
+        "sns/instagram/generated/3d_shots/shot_04b_find_me_answer.jpg"
+      ],
+      "caption": "【5秒チャレンジ】この無人のショッピングモールの中に、1人だけ隠れています👀✨\n見つけられましたか？\n\n正解は2枚目にスワイプ👉\n（分かった人はコメントで「見つけた！」と教えてね！）\n\n3D写真さがしゲーム『PASSHARI』では、広いモールを歩き回って写真の手がかりや隠れたキャラを探しだします📷\n\n🇬🇧 [5-Second Challenge] Someone is hiding in this empty shopping mall 👀 Can you spot them before swiping to Slide 2?\n\n#PASSHARI #ウォーリーを探せ #探し絵 #インディーゲーム #個人ゲーム開発 #indiegame #gamedev #cozygame",
+      "published_media_id": null,
+      "published_at": null
+    },
+    {
+      "id": "post-005",
+      "title": "【優先2・初Reels】激ムズ0.07秒！お手本と同じ瞬間でタップして今日の運勢を占おう",
+      "scheduled_at": "2026-12-31T20:00:00+09:00",
+      "status": "pending",
+      "media_type": "REELS",
+      "video": "sns/instagram/generated/reel_anim_02_tap_match.mp4",
+      "images": [],
+      "caption": "【激ムズ0.07秒チャレンジ】お手本とまったく同じ瞬間でタップして、今日の運勢を占ってね！📷✨\n\nフェイントに引っかからずに「100点【激レア・超大吉】」を出せる人はいる…？\n何点・何吉だったかコメントで教えてね！👇\n\n🇬🇧 [0.07s Hard Challenge] Tap at the exact moment to match the target photo and test your luck today! Comment your score! 👇\n\n#今日の運勢 #おみくじ #タップゲーム #タイミングゲーム #ミニゲーム #PASSHARI #reels #indiegame",
+      "published_media_id": null,
+      "published_at": null
+    },
+    {
+      "id": "post-003",
+      "title": "【優先3・元旦3D】あけましておめでとう！超広角0.5倍セルフィー＆光学ボケ",
+      "scheduled_at": "2027-01-01T20:00:00+09:00",
+      "status": "pending",
+      "images": [
+        "sns/instagram/generated/3d_shots/shot_01_wide_selfie.jpg",
+        "sns/instagram/generated/3d_shots/shot_02_bokeh_rasen.jpg"
+      ],
+      "caption": "あけましておめでとうございます！🎍📷\n今年も3D写真さがしゲーム『PASSHARI』の開発を全力で進めていきます！\n\n新年最初の2枚は、ゲーム内の3Dモールで撮った撮りおろしショット✨\n1️⃣ 光の木と大時計を背負った「0.5倍超広角セルフィー」\n2️⃣ らせん書房の本棚越しに狙った「前ボケ覗き見ショット」\n\nこんなふうに画角やアングルを工夫して写真を撮って、友達に「ここどこ？」と出題するゲームです。\n1枚目と2枚目、どっちのアングルが好きですか？\n\n🇬🇧 Happy New Year 2027! ✨ Two fresh 3D shots from \"PASSHARI\": 0.5x ultra-wide selfie under the Tree of Light & shallow-DOF peek inside the bookstore. Which angle do you prefer?\n\n#PASSHARI #あけましておめでとうございます #インディーゲーム #個人ゲーム開発 #indiegame #gamedev #cozygames #3Dゲーム",
+      "published_media_id": null,
+      "published_at": null
+    },
+    {
+      "id": "post-006",
+      "title": "【優先4・ギャラリー】ひかりの森モール お気に入り4選（ポラロイド風）",
+      "scheduled_at": "2027-01-02T20:00:00+09:00",
+      "status": "pending",
+      "images": [
+        "sns/instagram/generated/post006_gallery_mall_4x5.jpg"
+      ],
+      "caption": "ひかりの森モール、お気に入りの4スポットをポラロイド風に並べてみました📷✨\n\n01. 光の木の吹き抜け（ガラス屋根から陽が差す中央広場）\n02. おとのは楽器（2F・ギターやピアノが並ぶ木の空間）\n03. ブックブク（2F・丸いバブルチェアで読書できる本屋）\n04. 映画館 ひかり座（3F・赤い絨毯とレトロな映写機）\n\n『PASSHARI』では、こんな専門店をめぐりながら写真の手がかりを探します。\n4つの中で一番行ってみたい場所、番号で教えてください！\n\n🇬🇧 4 cozy photo spots from \"Hikari no Mori Mall\" in PASSHARI! Which one would you visit first? (01–04)\n\n#PASSHARI #ひかりの森モール #インディーゲーム #個人ゲーム開発 #cozygame #indiegame #gamedev #3Dアート",
+      "published_media_id": null,
+      "published_at": null
+    },
+    {
+      "id": "post-007",
+      "title": "【優先5・開発裏側】制作の裏側チラ見せ！3Dワイヤーフレーム比較",
+      "scheduled_at": "2027-01-03T20:00:00+09:00",
+      "status": "pending",
+      "images": [
+        "sns/instagram/generated/post004_1_hikariza_4x5.jpg",
+        "sns/instagram/generated/post004_2_kutsuya_4x5.jpg",
+        "sns/instagram/generated/post004_3_watari_4x5.jpg"
+      ],
+      "caption": "モールの裏側、ちょっとだけチラ見せ🛠️✨\n\n『PASSHARI』はWebブラウザ（Three.js）でサクッと遊べる3Dゲームを目指して開発しています。\n\n1️⃣ 映画館「ひかり座」（ワイヤーフレーム ⇄ 完成）\n2️⃣ 靴屋「くつのあしあと」（ワイヤーフレーム ⇄ 完成）\n3️⃣ 楽器店や果実パーラーが並ぶ2階の渡り廊下\n\n光や影をあらかじめ焼き付ける工夫で、温かみのあるモールを軽快に歩き回れるように作っています！\n開発の詳しい裏話はプロフィールの note にも書いていくので、ぜひ覗いてみてください📝\n\n🇬🇧 Behind the scenes of \"PASSHARI\"! Wireframe vs. final render of our 3D mall running right in the browser with Three.js.\n\n#PASSHARI #gamedev #indiegame #threejs #blender #3dmodeling #インディーゲーム #個人ゲーム開発",
+      "published_media_id": null,
+      "published_at": null
+    }
+  ]
+}
