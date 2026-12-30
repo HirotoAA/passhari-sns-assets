@@ -24,6 +24,7 @@ jobs:
       - name: Verify connection and publish due posts
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: "17841417133853930"
           IG_IMAGE_BASE_URL: https://raw.githubusercontent.com/HirotoAA/passhari-sns-assets/main
         run: |
           python sns/instagram/ig_bot.py verify
