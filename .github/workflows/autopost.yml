@@ -2,8 +2,8 @@ name: PASSHARI Instagram AutoPost
 
 on:
   schedule:
-    # 毎日 20:00 JST (11:00 UTC) に実行
-    - cron: '0 11 * * *'
+    # 毎日 20:17 JST (11:17 UTC) に実行（00分ジャストのGitHub混雑遅延を回避）
+    - cron: '17 11 * * *'
   workflow_dispatch:
 
 permissions:
